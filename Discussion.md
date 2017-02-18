@@ -1,6 +1,3 @@
-Discussion
-==========
-
 Resume of our 3 approaches
 --------------------------
 
