@@ -1,6 +1,3 @@
-Testing the nets
-================
-
 Recap of the training
 ---------------------
 
