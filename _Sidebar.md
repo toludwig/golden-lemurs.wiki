@@ -1,4 +1,4 @@
-[**Introduction**](https://github.com/toludwig/golden-lemurs/wiki/home)
+[**Home**](https://github.com/toludwig/golden-lemurs/wiki/home)
 
 [**Approach**](https://github.com/toludwig/golden-lemurs/wiki/approach)
 
