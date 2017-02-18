@@ -4,14 +4,14 @@ Introduction
 Table of Contents
 -----------------
 
-[**Approach**](/docs/approach)
-[**FFN**](/docs/ffn)
-[**CNN**](/docs/cnn)
-[**RNN**](/docs/rnn)
-[**Ensemble**](/docs/ensemble)
-[**Training**](/docs/training)
-[**Results**](/docs/results)
-[**Discussion**](/docs/discussion)
+[**Approach**](/docs/approach)  
+[**FFN**](/docs/ffn)  
+[**CNN**](/docs/cnn)  
+[**RNN**](/docs/rnn)  
+[**Ensemble**](/docs/ensemble)  
+[**Training**](/docs/training)  
+[**Results**](/docs/results)  
+[**Discussion**](/docs/discussion)  
 
 Abstract
 --------
