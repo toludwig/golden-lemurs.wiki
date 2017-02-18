@@ -3,7 +3,7 @@ Recurrent Neural Networks
 
 So far we were concerned with networks that get inputs of a fixed size. But sometimes we just don't know their size, mostly in cases of (temporal) sequences. That's what Recurrent Neural Networks (RNNs) are best suited for, data that exhibits patterns over time. They find applications in recognition of (handwritten) text and speech, or at the stock market. For this they have a special ability, they 'save' previous input. As the name suggests, they have recurrent 'synapses', i.e. edges going back in circles to the same cell. Here is how it looks if you unfold this circle three times \[[1](http://www.nature.com/nature/journal/v521/n7553/abs/nature14539.html)\]:
 
-![](/https://github.com/toludwig/golden-lemurs/docs/img/rnn.jpg)
+![](https://github.com/toludwig/golden-lemurs/docs/img/rnn.jpg)
 
 The Long Short-Term Memory net
 ==============================
@@ -12,7 +12,7 @@ However, the trouble with most types of RNNs is that they are essentially unable
 
 Its nodes do no longer look like simple neurons, but rather like complex **memory cells**, here again unfolded \[[2](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)\]:
 
-![](/https://github.com/toludwig/golden-lemurs/docs/img/LSTM.png)
+![](https://github.com/toludwig/golden-lemurs/docs/img/LSTM.png)
 
 Each cell gets its memory \(C\) from its earlier state, shown by the continuous horizontal line at the top. Further, this state can be influenced by new inputs \(x\) which can be whole vectors. But they are weighted by certain gates, depicted by \(\sigma\) or \(\tanh\). Internally these gates consist of a layer of neurons with sigmoid activation functions that squash the input values in ranges of \[0, 1\] or \[-1, 1\] respectively. The following list explains what is going on in the cell from left to right:
 
@@ -32,7 +32,7 @@ Data preprocessing
 
 From our [Training Data Mining](/docs/approach) we have given a list of commit timestamps within the whole lifetime of each repo. The objective was to create a time profile for a period of a week or a month to see how commits are distributed, maybe even detect class-specific peaks. The function for the preprocessing basically does a binning of our list, it can be found here: `networks.Data.commit_time_profile`. It yields histograms like these, here for the classes DEV and HW:
 
-![](/https://github.com/toludwig/golden-lemurs/docs/img/commit_time_profiles.png)
+![](https://github.com/toludwig/golden-lemurs/docs/img/commit_time_profiles.png)
 
 Unfortunately, as one might suspect from the graphs, there does not really seem to be that much information in the commit times with regard to the categories. Also there are many sparse profiles of repos with very few commits.
 
