@@ -10,7 +10,7 @@ According to this we could decide, which networks to drop from our final classif
 
 For illustration here are the training plots. One can see how fast the CNNs converge. The upper graph is for the README and the one below for the commit CNN:
 
-![](/assets/docs/img/learning_progress.png)
+![](/docs/img/learning_progress.png)
 
 Testing the nets
 ----------------
