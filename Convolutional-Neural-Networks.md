@@ -1,6 +1,3 @@
-Convolutional Neural Networks
-=============================
-
 Convolutional neural networks are actually known to be very successful visual classifiers. However, they can also be applied in Computational Linguistics for semantic analysis of text. In our case, we want to learn the the topic of a Repository by 'reading' its README.
 
 Background of convolutions in Computer Vision
