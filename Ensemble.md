@@ -1,6 +1,3 @@
-The Ensemble Network
-====================
-
 After training of all the networks we needed to make a decision: Which networks are worthy to be integrated in the final classifier regarding accuracy but also regarding the amount of computation time.
 
 We choose only the following two networks:
