@@ -81,8 +81,8 @@ With the downloaded data we extend our JSON files from above. Thus we yield the 
       {...}, ...
     ]
 
-[Training design](/docs/training)
----------------------------------
+Training design
+---------------
 
 Note further that we will *NOT* train on the repository names later, otherwise we would of course overfit with respect to this information.
 
