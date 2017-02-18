@@ -15,3 +15,5 @@
 [**Results**](https://github.com/toludwig/golden-lemurs/wiki/results)
 
 [**Discussion**](https://github.com/toludwig/golden-lemurs/wiki/discussion)
+
+[**References**](https://github.com/toludwig/golden-lemurs/wiki/references)
