@@ -1,6 +1,3 @@
-Training of the networks
-========================
-
 Training of a network means basically adjusting its weights in order to fit it to the function of the inputs to the desired outputs. This way the model *learns* to predict the classes even for repositories it has never seen before. The only thing we have to do is show the network our sample inputs, let it do its prediction (which is random at the beginning of training) and give it a feedback. This is called *Supervised Learning*.
 
 This section describes the training of each network which is basically the same procedure for all.
