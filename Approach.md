@@ -1,5 +1,5 @@
 Features we consider important
-==============================
+------------------------------
 
 We decided to focus on the following data fields, which can be grouped into numerical, textual and temporal ones:
 
