@@ -2,11 +2,11 @@
 
 [**Approach**](https://github.com/toludwig/golden-lemurs/wiki/approach)
 
-[**FFN**](https://github.com/toludwig/golden-lemurs/wiki/ffn)
+[**FFN**](https://github.com/toludwig/golden-lemurs/wiki/feed-forward-neural-networks)
 
-[**CNN**](https://github.com/toludwig/golden-lemurs/wiki/cnn)
+[**CNN**](https://github.com/toludwig/golden-lemurs/wiki/convolutional-neural-networks)
 
-[**RNN**](https://github.com/toludwig/golden-lemurs/wiki/rnn)
+[**RNN**](https://github.com/toludwig/golden-lemurs/wiki/recurrent-neural-networks)
 
 [**Ensemble**](https://github.com/toludwig/golden-lemurs/wiki/ensemble)
 
