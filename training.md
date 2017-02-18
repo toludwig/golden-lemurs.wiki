@@ -37,7 +37,7 @@ Gradient descent and Backpropagation
 
 Now that we have an loss function, we want to minimize the error, i.e. we want to find a (hopefully) global minimum on its surface \[[1](http://www.holehouse.org/mlclass/01_02_Introduction_regression_analysis_and_gr_files/Image%20%5B16%5D.png)\]:
 
-![](/docs/img/gradient_descent.png)
+![](/https://github.com/toludwig/golden-lemurs/docs/img/gradient_descent.png)
 
 This is done by adjusting the weights (in the image there are only two, depicted as \(\theta_i\)) in a way that leads us to the valleys of the function. This in turn can be achieved by calculating the **gradient** of the loss function, i.e. the derivative with respect to each weight. Intuitively, one can think of the gradient as a vector pointing to the steepest direction of the error surface. Because we want to 'go *down* the hill', we take the negative derivative: \[w_{new} = w - \eta \cdot \frac{\partial CEL}{\partial w}\]
 
@@ -45,7 +45,7 @@ This is done by adjusting the weights (in the image there are only two, depicted
 
 We do this update for all the weights starting at the last weight layer. The layers before are a little bit more complex to update, but there is an algorithm for that: **Backpropagation of Error** or just BP. As the name suggests, the updates are performed from the output layer backwards, again by differentiating. This involves repeated use of the *chain-rule* over all the activation functions until one arrives at the desired weight. Suppose, we have the following chain of neurons \(i\), \(j\) and \(k\) in the net...
 
-![](/docs/img/backpropagation.png)
+![](/https://github.com/toludwig/golden-lemurs/docs/img/backpropagation.png)
 
 In this situation, you would calculate the update \(\Delta w_{i,j}\) by: \[\Delta w_{i,j} = \frac{\partial CEL}{\partial \sigma(k)} \cdot \frac{\partial \sigma(k)}{\partial relu(j)} \cdot \frac{\partial relu(j)}{\partial relu(i)} \cdot \frac{\partial relu(i)}{\partial w_{i,j}}\]
 
