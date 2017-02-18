@@ -24,7 +24,7 @@ First of all the README obviously carries very much information. This is one of 
 The idea behind the analysis of commit times was, that there are probably certain time profiles (say within a week), that repeat over the lifetime of the repository. This could be characteristic for each category, think of weekly homework, as opposed to development repos facing far more frequent updates.
 
 Classifiers we will use
-=======================
+-----------------------
 
 We decided to work with **Neural Networks**. They are very adaptive classifiers which have some biological, cognitive foundation. Also there are many possible architectures for such nets with state-of-the-art applications. To reflect the grouping we did above, we will try out...
 
@@ -41,7 +41,7 @@ For the implementation we use the Python based **Tensorflow** Framework for Mach
 Each of the classifiers, the topologies and the training mechanism used is described separately in the following sections. In fact, we tried many different topologies for each architecture and obviously cannot report everything. Also, in the course of development certain nets (e.g. the FFN) proved not to show the expected performance. We decided to focus on adjusting the working ones, but nevertheless not to drop the others, but rather having them contribute a few percentages to the final accuracy.
 
 Training data mining
-====================
+--------------------
 
 We started off by writing a python script (`rate_url.py`) to interactively classify URLs, which we manually browsed for using Google in order to get representative amounts of samples for each class, e.g. by searching for 'GitHub physics homework' explicitly. Soon we noticed that this is no satisfactory method to get large amounts of training data, so we automated the procedure.
 
