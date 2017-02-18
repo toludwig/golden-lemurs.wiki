@@ -1,6 +1,3 @@
-Recurrent Neural Networks
-=========================
-
 So far we were concerned with networks that get inputs of a fixed size. But sometimes we just don't know their size, mostly in cases of (temporal) sequences. That's what Recurrent Neural Networks (RNNs) are best suited for, data that exhibits patterns over time. They find applications in recognition of (handwritten) text and speech, or at the stock market. For this they have a special ability, they 'save' previous input. As the name suggests, they have recurrent 'synapses', i.e. edges going back in circles to the same cell. Here is how it looks if you unfold this circle three times \[[1](http://www.nature.com/nature/journal/v521/n7553/abs/nature14539.html)\]:
 
 ![](https://github.com/toludwig/golden-lemurs/docs/img/rnn.jpg)
