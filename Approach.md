@@ -28,13 +28,13 @@ Classifiers we will use
 
 We decided to work with **Neural Networks**. They are very adaptive classifiers which have some biological, cognitive foundation. Also there are many possible architectures for such nets with state-of-the-art applications. To reflect the grouping we did above, we will try out...
 
--   a simple **Feed Forward Network** ([FFN](/docs/ffn)) for the numerical data,
--   a **Recurrent Neural Network** ([RNN](/docs/rnn)) for temporal analysis of commit times, and
--   a **Convolutional Neural Network** ([CNN](/docs/cnn)) for text analysis.
+-   a simple **Feed Forward Network** ([FFN](feed-forward-neural-networks)) for the numerical data,
+-   a **Recurrent Neural Network** ([RNN](recurrent-neural-networks)) for temporal analysis of commit times, and
+-   a **Convolutional Neural Network** ([CNN](convolutional-neural-networks)) for text analysis.
 
 In this way we employ networks of increasing complexity. Instead of having traditional handcrafted systems, we demonstrate the applicability and variability of Neural Networks for parameters known to be working very well for the respective architectures. Hence, our nets are specialized each in its input group and yield independent, possible different category predictions. To obtain a single prediction for a given repo, we use yet another network,
 
--   an [**ensemble network**](/docs/ensemble) that combines the output of the upper ones.
+-   an [**ensemble network**](ensemble) that combines the output of the upper ones.
 
 For the implementation we use the Python based **Tensorflow** Framework for Machine Learning. For a quick introduction, see the excellent [Tensorflow Tutorials](https://www.tensorflow.org/tutorials/) and of course the respective parts of our code documentation, especially in `NumericFFN.py`.
 
@@ -86,10 +86,4 @@ Training design
 
 Note further that we will *NOT* train on the repository names later, otherwise we would of course overfit with respect to this information.
 
-We split the data for each category into a 90% **training set** and a 10% **test set**. The former is used for training obviously and the latter for later validation (see [the results](/docs/results)).
-
-------------------------------------------------------------------------
-
-[Previous page: Introduction](/docs/intro)
-[Next page: Feed-forward network](/docs/ffn)
-[Table of Contents](/docs/intro)
+We split the data for each category into a 90% **training set** and a 10% **test set**. The former is used for training obviously and the latter for later validation (see [the results](results)).

@@ -12,8 +12,3 @@ List of useful Blogs
 -   [**WildML** on CNNs for Text](http://www.wildml.com/2015/12/implementing-a-cnn-for-text-classification-in-tensorflow/)
 -   [**foldl** on GloVe](http://www.foldl.me/2014/glove-python/)
 -   [**Sebastian Ruder** on gradient descent](http://sebastianruder.com/optimizing-gradient-descent/index.html)
-
-------------------------------------------------------------------------
-
-[Previous page: Discussion](/docs/discussion)
-[Table of Contents](/docs/intro)

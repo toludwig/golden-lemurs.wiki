@@ -1,14 +1,14 @@
 Table of Contents
 -----------------
 
-[**Approach**](/docs/approach)  
-[**FFN**](/docs/ffn)  
-[**CNN**](/docs/cnn)  
-[**RNN**](/docs/rnn)  
-[**Ensemble**](/docs/ensemble)  
-[**Training**](/docs/training)  
-[**Results**](/docs/results)  
-[**Discussion**](/docs/discussion)  
+[**Approach**](approach)  
+[**FFN**](ffn)  
+[**CNN**](cnn)  
+[**RNN**](rnn)  
+[**Ensemble**](ensemble)  
+[**Training**](training)  
+[**Results**](results)  
+[**Discussion**](discussion)  
 
 Abstract
 --------
@@ -18,9 +18,3 @@ When approaching this competition, we decided early on that various forms of neu
 While some of these classifiers did not fulfill our expectations, we observed great results with convolutional networks applied to word embeddings of READMEs and commit messages. On top of this, we used a deep feed-forward neural classifier to combine the predictions of our sub-nets into a final conclusion instead of using a linear classifier.
 
 For training, we used automatically picked repositories chosen by a heuristic. Our classifier shows good performance and could also be applied to other text classification tasks, although it is hindered by our training dataset which only includes a narrow distribution of repositories.
-
-------------------------------------------------------------------------
-
-[Next page: feed-forward network](/docs/ffn)
-
-

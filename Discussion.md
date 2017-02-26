@@ -35,9 +35,3 @@ Here are three URLs on which our approach semantic approach should also perform 
 The 1. is a DEV but contains many references to courses. Anyway the net is very sure that this it is DEV.
 No. 2 is correctly classified as a HW repo although there is no README.
 The last repo is a special HW, because it is very often forked and starred.
-
-------------------------------------------------------------------------
-
-[Previous page: Results](/docs/results)
-[Next page: References](/docs/referencs)
-[Table of Contents](/docs/intro)

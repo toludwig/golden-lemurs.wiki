@@ -1,6 +1,6 @@
 Feed Forward Neural Networks (FFNs) are simple networks of 'neurons' that take an input, *propagate* it through some hidden layers and give you an output for each individual class you specify. In a way, this structure resembles neurons in the brain, connected by one-way synapses.
 
-![](https://github.com/toludwig/golden-lemurs/docs/img/ffn.png)
+![](https://github.com/toludwig/golden-lemurs.wiki/blob/master/img/ffn.png)
 
 The topology we use for this is the following:
 
@@ -29,9 +29,3 @@ The last layer, i.e. the output layer of the net, has a special task: It should 
 \[y_j = \frac{e^{x_j}}{\sum_{k=1}^K e^{x_k}}\]
 
 What it does is normalizing the inputs so that the outputs sum up to one and we get nice percentages.
-
-------------------------------------------------------------------------
-
-[Previous page: Introduction](/docs/intro)
-[Next page: Convolutional network](/docs/cnn)
-[Table of Contents](/docs/intro)
