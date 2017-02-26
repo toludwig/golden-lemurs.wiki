@@ -2,11 +2,11 @@ Table of Contents
 -----------------
 
 [**Approach**](approach)  
-[**FFN**](ffn)  
-[**CNN**](cnn)  
-[**RNN**](rnn)  
+[**FFN**](feed-forward-neural-networks)  
+[**CNN**](convolutional-neural-networks)  
+[**RNN**](recurrent-neural-networks)  
 [**Ensemble**](ensemble)  
-[**Training**](training)  
+[**Training**](training-of-the-networks)  
 [**Results**](results)  
 [**Discussion**](discussion)  
 
